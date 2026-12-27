@@ -367,14 +367,36 @@ h4 {
   color: white;
   font-size: 10px;
 }
-.project-card:nth-child(2) .preview {
+.project-card:nth-child(3) .preview {
   --t: #42bfcb;
 }
-.project-card:nth-child(3) .preview {
+.project-card:nth-child(4) .preview {
   --t: #df87bd;
 }
-.project-card:nth-child(4) .preview {
+.project-card:nth-child(5) .preview {
   --t: #507fef;
+}
+.featured {
+  border-color: #8f7bff99;
+}
+.featured .preview {
+  --t: #6d5eff;
+}
+.featured .mock i {
+  color: #b9adff;
+}
+.facts {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0;
+  font-size: 15px;
+}
+.facts dt {
+  font-weight: 600;
+}
+.facts dd {
+  margin: 0;
+  opacity: 0.82;
 }
 .mock {
   display: grid;
@@ -405,7 +427,7 @@ h4 {
 .calendar i:nth-child(4n) {
   background: var(--t);
 }
-.project-card:nth-child(n + 3) .mock {
+.project-card:nth-child(n + 4) .mock {
   width: 166px;
   justify-items: center;
   border: 4px solid #455375;
